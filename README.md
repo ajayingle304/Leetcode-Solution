@@ -4,10 +4,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
 | [0845-longest-mountain-in-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0845-longest-mountain-in-array) |
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
 | [0845-longest-mountain-in-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0845-longest-mountain-in-array) |
 ## Dynamic Programming
 |  |
@@ -17,4 +19,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0845-longest-mountain-in-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0845-longest-mountain-in-array) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
