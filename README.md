@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
 | [0845-longest-mountain-in-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0845-longest-mountain-in-array) |
+| [0877-stone-game](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0877-stone-game) |
 ## Two Pointers
 |  |
 | ------- |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0845-longest-mountain-in-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0845-longest-mountain-in-array) |
+| [0877-stone-game](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0877-stone-game) |
 ## Enumeration
 |  |
 | ------- |
@@ -41,4 +43,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0059-spiral-matrix-ii) |
+## Math
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0877-stone-game) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
