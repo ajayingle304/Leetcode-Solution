@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0136-single-number) |
 | [0283-move-zeroes](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0845-longest-mountain-in-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0845-longest-mountain-in-array) |
@@ -97,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0442-find-all-duplicates-in-an-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
