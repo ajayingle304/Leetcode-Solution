@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0136-single-number) |
+| [0164-maximum-gap](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0164-maximum-gap) |
 | [0283-move-zeroes](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0845-longest-mountain-in-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0845-longest-mountain-in-array) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
+| [0164-maximum-gap](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0164-maximum-gap) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0912-sort-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0912-sort-an-array) |
 ## String
@@ -85,10 +87,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0164-maximum-gap) |
 | [0912-sort-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0912-sort-an-array) |
 ## Radix Sort
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0164-maximum-gap) |
 | [0912-sort-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0912-sort-an-array) |
 ## Counting Sort
 |  |
@@ -102,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0136-single-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
