@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0059-spiral-matrix-ii) |
+| [0075-sort-colors](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0136-single-number) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0283-move-zeroes) |
 | [0845-longest-mountain-in-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0845-longest-mountain-in-array) |
@@ -34,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
 | [0164-maximum-gap](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0164-maximum-gap) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -110,4 +113,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0164-maximum-gap) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
