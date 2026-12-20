@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0075-sort-colors](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
 | [0164-maximum-gap](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0164-maximum-gap) |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
