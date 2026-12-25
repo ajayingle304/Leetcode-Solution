@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0152-maximum-product-subarray) |
 | [0164-maximum-gap](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0164-maximum-gap) |
 | [0283-move-zeroes](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0349-intersection-of-two-arrays) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0152-maximum-product-subarray) |
 | [0845-longest-mountain-in-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0845-longest-mountain-in-array) |
 | [0877-stone-game](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0877-stone-game) |
 ## Enumeration
