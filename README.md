@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0912-sort-an-array) |
 | [1672-richest-customer-wealth](https://github.com/ajayingle304/Leetcode-Solution/tree/master/1672-richest-customer-wealth) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ajayingle304/Leetcode-Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
@@ -114,12 +116,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0912-sort-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0442-find-all-duplicates-in-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
