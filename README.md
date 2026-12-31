@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0059-spiral-matrix-ii) |
+| [0066-plus-one](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0268-missing-number) |
 | [0877-stone-game](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0877-stone-game) |
 ## Minimax
