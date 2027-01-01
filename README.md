@@ -149,10 +149,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0349-intersection-of-two-arrays) |
 ## Linked List
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0061-rotate-list) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ajayingle304/Leetcode-Solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
